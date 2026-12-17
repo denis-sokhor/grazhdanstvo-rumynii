@@ -17,6 +17,10 @@ social:
     - https://www.youtube.com/channel/UCYo76QOicaMfa0YUaSyg09Q
 defaults:
   - scope:
+      path: ""
+    values:
+      image: /assets/social-preview.png
+  - scope:
       path: "uk"
     values:
       lang: uk
