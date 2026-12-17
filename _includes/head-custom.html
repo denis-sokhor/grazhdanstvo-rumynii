@@ -1,0 +1,6 @@
+{% assign p = page.path | remove_first: "ru/" | remove_first: "uk/" | replace: ".md", ".html" | replace: "index.html", "" %}
+{% if page.path contains "ru/" or page.path contains "uk/" %}
+<link rel="alternate" hreflang="ru" href="{{ site.url }}{{ site.baseurl }}/ru/{{ p }}">
+<link rel="alternate" hreflang="uk" href="{{ site.url }}{{ site.baseurl }}/uk/{{ p }}">
+{% endif %}
+<meta name="author" content="Денис Сохор">
