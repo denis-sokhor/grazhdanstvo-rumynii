@@ -1,0 +1,21 @@
+title: Гражданство Румынии по происхождению — открытый справочник
+description: Кто имеет право, документы, подача в ANC через SPV, сроки по закону 2–2,5 года, сертификат B1, присяга, стоимость, отказ и суд. RU/UA. Денис Сохор, sokhor-global.com
+lang: ru
+author: Денис Сохор
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-relative-links
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+  - jekyll-seo-tag
+  - jekyll-sitemap
+relative_links:
+  enabled: true
+  collections: false
+titles_from_headings:
+  enabled: true
+  strip_title: false
+exclude:
+  - scripts/
+  - .github/
