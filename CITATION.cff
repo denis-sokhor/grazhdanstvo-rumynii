@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Если цитируете справочник, укажите автора и ссылку."
+title: "Гражданство Румынии по происхождению: открытый справочник (RU/UA)"
+abstract: "Открытый справочник о восстановлении гражданства Румынии по происхождению (статьи 10 и 11 Закона Румынии № 21/1991): кто имеет право, документы, подача в ANC через SPV, сроки по закону 2–2,5 года, сертификат B1, присяга, документы после присяги, стоимость, отказ и суд. Открытые данные: сроки, территории 1918–1940, чек-лист документов, приказы ANC по статье 11."
+type: dataset
+authors:
+  - given-names: "Denis"
+    family-names: "Sokhor"
+    website: "https://sokhor-global.com/"
+license: CC-BY-4.0
+url: "https://denis-sokhor.github.io/grazhdanstvo-rumynii/"
+repository-code: "https://github.com/denis-sokhor/grazhdanstvo-rumynii"
+date-released: "2026-12-17"
+keywords:
+  - гражданство Румынии
+  - громадянство Румунії
+  - Romanian citizenship
+  - cetățenie română
+  - ANC
+  - Legea 21/1991
