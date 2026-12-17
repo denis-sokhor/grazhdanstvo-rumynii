@@ -4,8 +4,9 @@ https://cetatenie.just.ro/ordine-articolul-1-1/ (публичный список
 
 Берёт только дату, номер приказа и ссылку на PDF. Сами PDF не скачивает.
 Запрос идёт с честным именем бота; robots.txt сайта такие запросы разрешает.
-Если сайт не отвечает или формат страницы изменился — ничего не меняет и
-завершается с ошибкой (старые данные остаются).
+Если сайт не отвечает — ничего не меняет и выходит без ошибки (предупреждение в логе).
+Если формат страницы изменился — ничего не меняет и завершается с ошибкой.
+Запуск с уже скачанной страницей: python3 scripts/update_anc.py --from-file ordine11.html
 """
 import csv, datetime, html, json, os, re, sys, urllib.request
 
@@ -58,7 +59,18 @@ def write_csv(path, rows, fields):
 
 
 def main():
-    rows = parse(fetch())
+    # --from-file ПУТЬ: взять уже скачанную страницу (например, с Mac, где бот досье
+    # каждый день сохраняет её в DosarBot/radar/data/ordine11.html)
+    if len(sys.argv) > 2 and sys.argv[1] == "--from-file":
+        page = open(sys.argv[2], encoding="utf-8", errors="replace").read()
+    else:
+        try:
+            page = fetch()
+        except OSError as e:  # сайт ANC не отвечает (часто не пускает серверы)
+            print(f"::warning::Сайт ANC не ответил ({e}). Данные не менялись; "
+                  "их обновляет запуск с компьютера (--from-file).")
+            return
+    rows = parse(page)
     if len(rows) < 100:
         sys.exit(f"Похоже, страница ANC изменилась: найдено только {len(rows)} приказов. Данные не трогаю.")
     os.makedirs(DATA, exist_ok=True)
