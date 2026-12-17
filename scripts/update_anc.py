@@ -11,7 +11,7 @@ https://cetatenie.just.ro/ordine-articolul-1-1/ (публичный список
 import csv, datetime, html, json, os, re, sys, urllib.request
 
 URL = "https://cetatenie.just.ro/ordine-articolul-1-1/"
-UA = "grazhdanstvo-rumynii-data-bot/1.0 (+https://github.com/dsok30-lgtm/grazhdanstvo-rumynii)"
+UA = "grazhdanstvo-rumynii-data-bot/1.0 (+https://github.com/denis-sokhor/grazhdanstvo-rumynii)"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 LAST_N = 30
